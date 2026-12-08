@@ -131,4 +131,4 @@
 - [V] [PreparedStatement의 ?는 어디서 값과 만나는가](../src/content/posts/jdbc-driver-value-paths/index.md)
 - [ ] [실행계획 캐시 — PreparedStatement의 generic plan](../src/content/posts/_drafts/prepared-statement-generic-plan/index.md) (초안)
 - [ ] [좋아요는 어디서부터 어려워지는가](../src/content/posts/_drafts/like-feature-storage/index.md) (초안)
-- [ ] [배포할 때마다 목록 조회가 120초 걸렸다](../src/content/posts/slow-query-after-restart/index.md)
+- [ ] [서버를 기동한 뒤 목록 조회가 120초 걸렸다](../src/content/posts/slow-query-after-restart/index.md)
